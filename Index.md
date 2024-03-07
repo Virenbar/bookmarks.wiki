@@ -1,5 +1,3 @@
-# Index
-
 * [Software](Software)
 * [Online Services](Service)
 * [Development Resources](Development)
