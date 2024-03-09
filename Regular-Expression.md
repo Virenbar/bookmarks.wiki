@@ -1,5 +1,3 @@
-# Regex patterns
-
 ## Кадастровый номер
 
 [Regex101](https://regex101.com/r/Kb2L0r/2)  
