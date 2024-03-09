@@ -1,5 +1,3 @@
-# Services
-
 ## Uptime Monitor
 
 * [Better Uptime](https://betteruptime.com/)
