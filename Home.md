@@ -3,5 +3,5 @@
 * [Development Resources](Development)
 * [Regular Expression](Regular-Expression)
 * [.NET](.NET)
-* [JS/TS](TypeScript)
+* [TypeScript](TypeScript)
   * [discord.js](discord.js)
