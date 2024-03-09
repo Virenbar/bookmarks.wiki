@@ -1,9 +1,3 @@
-# Development Resources
-
-## [.NET](./net.md)
-
-## [JS/TS](./js-ts.md)
-
 ## Development playgrounds
 
 * [Codepen](https://codepen.io/pen/)
