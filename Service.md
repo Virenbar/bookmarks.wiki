@@ -19,6 +19,7 @@
 * [QuickInfo](https://quickinfo.io/)
 * [SharpLab](https://sharplab.io/)
 * [svg-path-editor](https://yqnn.github.io/svg-path-editor/)
+* [HardwareTester](https://hardwaretester.com/)
 
 ### JSON
 
