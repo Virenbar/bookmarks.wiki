@@ -45,6 +45,18 @@
 * [Graph](https://www.padowan.dk/download/)
 * [MagicaVoxel](https://ephtracy.github.io/)
 
+## Filesystem
+
+* [Advanced Renamer](https://www.advancedrenamer.com/)
+* [Everything](https://www.voidtools.com/)  
+  Locate files and folders by name instantly.
+* [Lockhunter](https://lockhunter.com/)
+* [PowerGREP](https://www.powergrep.com/)  
+  Software to Search through Files and Folders on Your PC and Network
+* [ReNamer](https://www.den4b.com/products/renamer)
+* [WizTree](https://diskanalyzer.com/)  
+  The FASTEST Disk Space Analyzer
+
 ## Network
 
 * [clumsy](https://jagt.github.io/clumsy/index.html)  
@@ -60,7 +72,7 @@
 * [Gerbera: UPnP Media Server for 2022](https://github.com/gerbera/gerbera)  
   Stream your digital media through your home network and consume it on all kinds of UPnP supporting devices 📱💻📺
 * [ReadyMedia](https://sourceforge.net/projects/minidlna/)  
-  ReadyMedia (formerly known as MiniDLNA) is a simple media server software, with the aim of being fully compliant with DLNA/UPnP-AV clients.
+  ReadyMedia is a simple media server software, with the aim of being fully compliant with DLNA/UPnP-AV clients.
 
 ## CMS
 
@@ -72,7 +84,6 @@
 
 * [Moonlight](https://moonlight-stream.com/)  
   Simple, Low-latency Game Streaming
-* ~~[Parsec](https://parsecgaming.com/)~~ **GBL**
 
 ## VPN/!DPI
 
@@ -124,7 +135,7 @@
   Airsonic, a Free and Open Source community driven media server (fork of Subsonic and Libresonic)
 * [Polaris](https://github.com/agersant/polaris/)  
   Polaris is a music streaming application, designed to let you enjoy your music collection from any computer or mobile device.
-* [Koel](https://github.com/koel/koel)
+* [Koel](https://github.com/koel/koel)  
   🐦 A personal music streaming server that works.
 
 ## System
@@ -154,14 +165,12 @@
 
 * [Aegis](https://github.com/beemdevelopment/Aegis)
 * [Ratiborus](http://forum.ru-board.com/topic.cgi?forum=2&topic=5734&start=4400)
-* [Lockhunter](https://lockhunter.com/)
 * [Spacedesk](https://www.spacedesk.net/download/)  
   Windows network display monitor software
 * [Synergy](https://symless.com/synergy)  
   Share one mouse and keyboard between multiple computers
 * [Laitis](https://laitis.ru/)  
   STT and Speech control
-* [PowerGREP](https://www.powergrep.com/)
 * [Windows Registry Recovery](http://www.mitec.cz/wrr.html)
 * [PatchCleaner](https://sourceforge.net/projects/patchcleaner/)  
   Remove unused files from Windows/Installer
@@ -179,3 +188,8 @@
 * [SpeedCrunch](https://speedcrunch.org/index.html)
 * [chaoticafractals](https://chaoticafractals.com/)
 * [Mathcha](https://www.mathcha.io/editor)
+
+## Blacklist
+
+* ~~[Parsec](https://parsecgaming.com/)~~ **Blocked**
+* ~~[ApexSQL](https://www.apexsql.com/)~~ **Blocked**
