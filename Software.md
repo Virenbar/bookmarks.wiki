@@ -188,6 +188,7 @@
 * [SpeedCrunch](https://speedcrunch.org/index.html)
 * [chaoticafractals](https://chaoticafractals.com/)
 * [Mathcha](https://www.mathcha.io/editor)
+* [Eagle](https://eagle.cool/)
 
 ## Blacklist
 
