@@ -1,3 +1,8 @@
+## Notes/Bookmarks
+
+* [Notion](https://www.notion.so/)
+* [Raindrop.io](https://raindrop.io/)
+
 ## Uptime Monitor
 
 * [Better Uptime](https://betteruptime.com/)
