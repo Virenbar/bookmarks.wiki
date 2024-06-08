@@ -176,6 +176,8 @@
 * [PatchCleaner](https://sourceforge.net/projects/patchcleaner/)  
   Remove unused files from Windows/Installer
 * [Ravioli Game Tools](https://www.scampers.org/steve/sms/other.htm#ravioli)
+* [АСТЕР](https://www.ibik.ru/ru/)
+  Многопользовательская система
 
 ## Unsorted
 
