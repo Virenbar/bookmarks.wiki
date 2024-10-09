@@ -4,7 +4,7 @@
 * [Replit](https://replit.com/)
 * [SharpLab](https://sharplab.io/)  
   .NET language playground
-* ~~[JSFiddle](https://jsfiddle.net/)~~ **GBL**
+* [JSFiddle](https://jsfiddle.net/)
 
 [More here](https://github.com/d-akara/development-resources#development-playgrounds/)
 
@@ -18,7 +18,7 @@
 
 ### MS SQL
 
-* [TSQL](/TSQL.md)
+* [TSQL](https://github.com/Virenbar/bookmarks/blob/master/TSQL.md)
 * [SSMSBoost](https://www.ssmsboost.com/) *[Free](https://gist.github.com/Virenbar/f971da9557734a457734a55a2428a9a9)*
 * ~~[dbForge Studio for MySQL](https://www.devart.com/dbforge/mysql/studio/)~~ **GBL**
 
