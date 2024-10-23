@@ -139,6 +139,10 @@
 * [Koel](https://github.com/koel/koel)  
   🐦 A personal music streaming server that works.
 
+## Video
+
+* [GUI's for yt-dlp / youtube-dl](https://www.reddit.com/r/youtubedl/wiki/info-guis/)
+
 ## System
 
 * [Memtest86+](https://memtest.org/)
