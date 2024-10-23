@@ -17,6 +17,10 @@
 * [SpotifyDown](https://spotifydown.com/ru)
 * ~~[Spotify Downloader](https://www.spotifydownloader.co/)~~
 
+##Video
+
+* [cobalt](https://cobalt.tools/)
+
 ## Other
 
 * [CyberChef](https://gchq.github.io/CyberChef)
