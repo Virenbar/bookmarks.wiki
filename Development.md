@@ -16,16 +16,16 @@
 
 ## SQL
 
+* [DBeaver](https://dbeaver.io/)
+* [HeidiSQL](https://www.heidisql.com/)
+* [DbGate ](https://github.com/dbgate/dbgate)
+* [WhoDB](https://github.com/clidey/whodb)
+
 ### MS SQL
 
 * [TSQL](https://github.com/Virenbar/bookmarks/blob/master/TSQL.md)
 * [SSMSBoost](https://www.ssmsboost.com/) *[Free](https://gist.github.com/Virenbar/f971da9557734a457734a55a2428a9a9)*
 * ~~[dbForge Studio for MySQL](https://www.devart.com/dbforge/mysql/studio/)~~ **GBL**
-
-### MySQL/MariaDB
-
-* [DBeaver](https://dbeaver.io/)
-* [HeidiSQL](https://www.heidisql.com/)
 
 [Other](https://mariadb.com/kb/en/graphical-and-enhanced-clients/)
 
