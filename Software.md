@@ -196,6 +196,8 @@
 * [chaoticafractals](https://chaoticafractals.com/)
 * [Mathcha](https://www.mathcha.io/editor)
 * [Eagle](https://eagle.cool/)
+* [kando](https://github.com/kando-menu/kando)  
+  Kando is a cross-platform pie menu for your desktop.
 
 ## Blacklist
 
