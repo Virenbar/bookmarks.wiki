@@ -42,6 +42,12 @@
 * [Momentum Matte icons](https://www.iconfinder.com/iconsets/Momentum_MatteEntireSet)
 * [Коллекция иконок для 1С (60000 шт.)](https://infostart.ru/public/159401/)
 
+### Web
+
+* [Font Awesome](https://docs.fontawesome.com/web/use-with/vue/use-with#nuxt)
+* [unocss](https://unocss.dev/presets/icons)
+* [Icones](https://icones.js.org/)
+
 ### Tools
 
 * [Convert PNG to ICO](https://convertico.com/)
