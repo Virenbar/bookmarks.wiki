@@ -82,6 +82,8 @@
 
 ## Streaming
 
+* [Sunshine](https://github.com/LizardByte/Sunshine)  
+  Self-hosted game stream host for Moonlight.
 * [Moonlight](https://moonlight-stream.com/)  
   Simple, Low-latency Game Streaming
 
