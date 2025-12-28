@@ -1,5 +1,3 @@
-# Software
-
 ## File Viewers
 
 * [ImageGlass](https://github.com/d2phap/ImageGlass)  
@@ -51,8 +49,8 @@
 * [Everything](https://www.voidtools.com/)  
   Locate files and folders by name instantly.
 * [Lockhunter](https://lockhunter.com/)
-* [PowerGREP](https://www.powergrep.com/)  
-  Software to Search through Files and Folders on Your PC and Network
+* [dnGrep](https://github.com/dnGrep/dnGrep)
+  Graphical GREP tool for Windows
 * [ReNamer](https://www.den4b.com/products/renamer)
 * [WizTree](https://diskanalyzer.com/)  
   The FASTEST Disk Space Analyzer
@@ -97,7 +95,13 @@
 * [GDPIControl](https://github.com/Virenbar/GDPIControl)  
   Tray control for GoodbyeDPI
 
-## Music/Sound
+## Media
+
+* [GUI's for yt-dlp / youtube-dl](https://www.reddit.com/r/youtubedl/wiki/info-guis/)
+* [Open Video Downloader](https://github.com/StefanLobbenmeier/youtube-dl-gui)
+* [Hitomi-Downloader](https://github.com/KurtBestor/Hitomi-Downloader)
+
+### Music/Sound
 
 * [Bandcamp Downloader](https://github.com/Otiel/BandcampDownloader)
 * [spotDL](https://github.com/spotDL/spotify-downloader)
@@ -140,10 +144,6 @@
   Polaris is a music streaming application, designed to let you enjoy your music collection from any computer or mobile device.
 * [Koel](https://github.com/koel/koel)  
   🐦 A personal music streaming server that works.
-
-## Video
-
-* [GUI's for yt-dlp / youtube-dl](https://www.reddit.com/r/youtubedl/wiki/info-guis/)
 
 ## System
 
